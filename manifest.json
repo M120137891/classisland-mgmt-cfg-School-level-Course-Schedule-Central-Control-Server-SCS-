@@ -1,17 +1,19 @@
 {
     "ServerKind": 0,
     "CoreVersion": "2.0.0.0",
-    "OrganizationName": "沈阳市第五中学高二年级课程表集控节点——版本号 : Beta-1",
-    "ClassPlanSource": {
-        "Value": "https://raw.githubusercontent.com/M120137891/classisland-mgmt-cfg-School-level-Course-Schedule-Central-Control-Server-SCS-/main/classplans.json",
-        "Version": 1
-    },
+    "OrganizationName": "沈阳市第五中学高二年级课程表集控节点——版本号 : Beta-2",
     "TimeLayoutSource": {
         "Value": "https://raw.githubusercontent.com/M120137891/classisland-mgmt-cfg-School-level-Course-Schedule-Central-Control-Server-SCS-/main/timelayouts.json",
+        "Version": 1
+    },
+    "1":{
+    "ClassPlanSource": {
+        "Value": "https://raw.githubusercontent.com/M120137891/classisland-mgmt-cfg-School-level-Course-Schedule-Central-Control-Server-SCS-/main/classplans.json",
         "Version": 1
     },
     "SubjectsSource": {
         "Value": "https://raw.githubusercontent.com/M120137891/classisland-mgmt-cfg-School-level-Course-Schedule-Central-Control-Server-SCS-/main/subjects.json",
         "Version": 1
+    }
     }
 }
