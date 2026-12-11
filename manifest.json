@@ -6,14 +6,12 @@
         "Value": "https://raw.githubusercontent.com/M120137891/classisland-mgmt-cfg-School-level-Course-Schedule-Central-Control-Server-SCS-/main/timelayouts.json",
         "Version": 1
     },
-    "1":{
     "ClassPlanSource": {
-        "Value": "https://raw.githubusercontent.com/M120137891/classisland-mgmt-cfg-School-level-Course-Schedule-Central-Control-Server-SCS-/main/classplans.json",
+        "Value": "https://raw.githubusercontent.com/M120137891/classisland-mgmt-cfg-School-level-Course-Schedule-Central-Control-Server-SCS-/main/测试班级/classplans.json",
         "Version": 1
     },
     "SubjectsSource": {
         "Value": "https://raw.githubusercontent.com/M120137891/classisland-mgmt-cfg-School-level-Course-Schedule-Central-Control-Server-SCS-/main/subjects.json",
         "Version": 1
-    }
     }
 }
